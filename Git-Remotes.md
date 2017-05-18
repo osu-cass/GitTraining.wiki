@@ -12,7 +12,6 @@ If you need to work with multiple repositories for a particular project you will
    * This will fetch all branches from remote
 3. `git checkout --track {name}/{remote-branch}`
 
-
 That's it. You can treat the remote branch the same as any origin branches. Merge changes between them and push!
 
 ## Setup Visual Studio
@@ -31,6 +30,7 @@ That's it. You can treat the remote branch the same as any origin branches. Merg
 10. Right click, select "New Local Branch From..."
 11. Create Branch, everything should be selected by default
 
+That's it. You can treat the remote branch the same as any origin branches. Merge changes between them and push!
 
 
 
